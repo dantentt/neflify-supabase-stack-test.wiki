@@ -1,0 +1,1 @@
+Getting a new page from the wiki
